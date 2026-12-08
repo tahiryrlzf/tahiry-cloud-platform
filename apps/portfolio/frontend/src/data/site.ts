@@ -16,7 +16,7 @@ export const site = {
     eyebrow: "Cloud / DevOps / DevSecOps",
     headline: "Infrastructure hybride, sécurisée, automatisée.",
     lede1: "Administrateur systèmes et réseaux avec plus de 5 ans d'expérience en production et titulaire d'un Master 2 en Réseaux & Systèmes, je possède une solide expérience en virtualisation, réseaux, sécurité des infrastructures et supervision (VMware, Sophos, pfSense, Active Directory, Zabbix).",
-    lede2: "En parallèle, je développe mes compétences en Cloud, DevOps et cybersécurité à travers deux projets pratiques : une plateforme cloud hybride intégrant Ansible, k3s, Argo CD et WireGuard, avec une chaîne CI/CD incluant des contrôles de sécurité, ainsi qu'un laboratoire SOC dédié à la supervision de sécurité, à la détection des événements, au triage des alertes et à l'automatisation de la réponse aux incidents avec Wazuh, Grafana, Loki et Shuffle.",
+    lede2: "En parallèle, je développe mes compétences en Cloud, DevOps et cybersécurité à travers des projets pratiques : une plateforme cloud hybride intégrant Ansible, k3s, Argo CD et WireGuard, avec une chaîne CI/CD incluant des contrôles de sécurité, ainsi qu'un laboratoire SOC dédié à la supervision de sécurité, à la détection des événements, au triage des alertes et à l'automatisation de la réponse aux incidents avec Wazuh, Grafana, Loki et Shuffle.",
     ctas: [
       { label: "Voir les projets", href: "#projects", variant: "primary" },
       { label: "Voir le parcours", href: "#skills", variant: "secondary" },

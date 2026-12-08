@@ -53,7 +53,7 @@ export const site = {
         "Laboratoire de sécurité opérationnel simulant un SOC d'entreprise. Intègre Wazuh (SIEM), Grafana/Loki pour l'observabilité, et Shuffle (SOAR) pour l'automatisation. Un Case Manager personnalisé (Flask/SQLite) permet le triage des alertes, l'enrichissement IOC et la gestion des tickets d'investigation.",
       tags: ["Wazuh", "Shuffle", "Grafana", "Loki", "Flask", "SQLite", "MITRE ATT&CK", "SOAR"],
       href: "https://github.com/tahiryrlzf/soc-analyst-lab",
-      status: "done" as const,
+      status: "live" as const,
     },
   ],
 

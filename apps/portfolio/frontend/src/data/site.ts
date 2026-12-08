@@ -16,7 +16,7 @@ export const site = {
     eyebrow: "Cloud / DevOps / DevSecOps",
     headline: "Infrastructure hybride, sécurisée, automatisée.",
     lede1: "Administrateur systèmes et réseaux avec plus de 5 ans d'expérience en production et titulaire d'un Master 2 en Réseaux & Systèmes, je possède une solide expérience en virtualisation, réseaux, sécurité des infrastructures et supervision (VMware, Sophos, pfSense, Active Directory, Zabbix).",
-    lede2: "J'évolue aujourd'hui vers le Cloud, le DevOps et le DevSecOps en concevant et documentant des plateformes techniques intégrant l'Infrastructure as Code (IaC), Kubernetes, la CI/CD, la sécurité et l'observabilité.",
+    lede2: "En parallèle, je développe mes compétences en Cloud, DevOps et cybersécurité à travers deux projets pratiques : une plateforme cloud hybride intégrant Ansible, k3s, Argo CD et WireGuard, avec une chaîne CI/CD incluant des contrôles de sécurité, ainsi qu'un laboratoire SOC dédié à la supervision de sécurité, à la détection des événements, au triage des alertes et à l'automatisation de la réponse aux incidents avec Wazuh, Grafana, Loki et Shuffle.",
     ctas: [
       { label: "Voir les projets", href: "#projects", variant: "primary" },
       { label: "Voir le parcours", href: "#skills", variant: "secondary" },
@@ -46,13 +46,13 @@ export const site = {
       status: "live" as const,
     },
     {
-      name: "SOC Lab",
-      tagline: "Détection et réponse à incidents",
+      name: "soc-analyst-lab",
+      tagline: "Laboratoire SOC : SIEM, SOAR & Réponse à incidents",
       description:
-        "Lab de détection : Wazuh, collecte de logs et scénarios MITRE ATT&CK. Projet séparé, à venir.",
-      tags: ["Wazuh", "MITRE", "SIEM"],
-      href: "",
-      status: "planned" as const,
+        "Laboratoire de sécurité opérationnel simulant un SOC d'entreprise. Intègre Wazuh (SIEM), Grafana/Loki pour l'observabilité, et Shuffle (SOAR) pour l'automatisation. Un Case Manager personnalisé (Flask/SQLite) permet le triage des alertes, l'enrichissement IOC et la gestion des tickets d'investigation.",
+      tags: ["Wazuh", "Shuffle", "Grafana", "Loki", "Flask", "SQLite", "MITRE ATT&CK", "SOAR"],
+      href: "https://github.com/tahiryrlzf/soc-analyst-lab",
+      status: "done" as const,
     },
   ],
 
@@ -66,12 +66,12 @@ export const site = {
       items: ["GitHub Actions", "GHCR", "Argo CD"],
     },
     {
-      domain: "DevSecOps",
-      items: ["Trivy", "Gitleaks", "Sealed Secrets", "NetworkPolicies", "PSA restricted"],
+      domain: "DevSecOps & Cybersécurité",
+      items: ["Wazuh (SIEM)", "Shuffle (SOAR)", "Trivy", "Gitleaks", "Sealed Secrets", "NetworkPolicies", "PSA restricted"],
     },
     {
       domain: "IaC & automatisation",
-      items: ["Ansible (rôles, Vault)", "Bash", "Python", "PowerShell", "Batch", "Cron"],
+      items: ["Ansible (rôles, Vault)", "Bash", "Python (Flask)", "PowerShell", "Batch", "Cron"],
     },
     {
       domain: "Réseau & sécurité",
@@ -92,7 +92,7 @@ export const site = {
     },
     {
       domain: "Supervision & observabilité",
-      items: ["Zabbix", "Prometheus", "Grafana"],
+      items: ["Zabbix", "Prometheus", "Grafana", "Loki"],
     },
     {
       domain: "Virtualisation & IaaS",

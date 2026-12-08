@@ -48,6 +48,7 @@ export const site = {
     {
       name: "soc-analyst-lab",
       tagline: "Laboratoire SOC : SIEM, SOAR & Réponse à incidents",
+      context: "Ce SOC surveille l'infrastructure hébergeant ce portfolio.", 
       description:
         "Laboratoire de sécurité opérationnel simulant un SOC d'entreprise. Intègre Wazuh (SIEM), Grafana/Loki pour l'observabilité, et Shuffle (SOAR) pour l'automatisation. Un Case Manager personnalisé (Flask/SQLite) permet le triage des alertes, l'enrichissement IOC et la gestion des tickets d'investigation.",
       tags: ["Wazuh", "Shuffle", "Grafana", "Loki", "Flask", "SQLite", "MITRE ATT&CK", "SOAR"],

@@ -11,9 +11,9 @@ resources:
 
 images:
   - name: ghcr.io/tahiryrlzf/tahiry-cloud-platform-frontend
-    newTag: c527193904dade380e8d645bdc1c7f8e75a0d357
+    newTag: 80485e0f7a00f7d8bda8eea7b25697eb5d6a10da
   - name: ghcr.io/tahiryrlzf/tahiry-cloud-platform-backend
-    newTag: c527193904dade380e8d645bdc1c7f8e75a0d357
+    newTag: 80485e0f7a00f7d8bda8eea7b25697eb5d6a10da
 
 replicas:
   - { name: portfolio-frontend, count: 1 }
